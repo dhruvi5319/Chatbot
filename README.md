@@ -136,7 +136,3 @@ Then open http://localhost:8080.
 - **Documents aren't per user:** All uploads go into one shared Pinecone index. The `Document` model already has a `userId` field that could be used to filter results by user.
 - **Hardcoded URLs:** Service addresses are written as `localhost` in the code. Moving them to environment variables would make deployment easier.
 - **Old OpenAI library:** The backend uses the pinned `openai==0.28` SDK. Upgrading to the current SDK would mean updating the chat and embedding calls.
-
-## Credits
-
-The AI backend was built together with [Namita Chougule](https://github.com/NamitaChougule17). Its original repository is [Pinecone-Web-Search](https://github.com/NamitaChougule17/Pinecone-Web-Search), and its commit history is kept in this repo.

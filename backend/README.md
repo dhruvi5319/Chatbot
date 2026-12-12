@@ -15,5 +15,3 @@ uvicorn app.main:app --port 5002 --reload
 ```
 
 The React app (port 8080) and Node API (port 5001) expect this service on port 5002.
-
-Originally built with Namita Chougule in [Pinecone-Web-Search](https://github.com/NamitaChougule17/Pinecone-Web-Search).
